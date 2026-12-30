@@ -1,0 +1,1 @@
+{"name":"drey-portfolio","version":"2.0.0","private":true,"type":"module","scripts":{"build":"node build.ts","check":"node --check index.js"},"engines":{"node":">=22.18.0"}}
